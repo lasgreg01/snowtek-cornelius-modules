@@ -37,7 +37,11 @@ export function parseWindow(value:string): Command {
 }
 
 const addon:AddonDefinition<Record<string,never>,Command>={
-  id:'snowtek_windows',apiVersion:1,minCoreVersion:'0.5.0',version:'0.1.0',sourceLabel:'Fenêtres',
+  id:'snowtek_windows',
+  apiVersion:1,
+  minCoreVersion:'0.5.0',
+  version:'0.1.1',
+  sourceLabel:'Fenêtres',
   display:{name:'SNOWTEK Windows',description:'Commandes de fenêtres locales du miroir.',example:{label:'Mes fenêtres',ref:'fenetres'}},
   configVersion:1,configDefaults:{},configSchema:{type:'object',properties:{},required:[],additionalProperties:false},
   dataVersion:1,freshMs:5000,dataSchema:{type:'object',additionalProperties:false,required:['action','target'],
